@@ -1,0 +1,10 @@
+services:
+  - name: voting-backend
+    type: web
+    env: node
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    plan: free
+    envVars:
+      - key: MONGO_URI
+        value: "mongodb+srv://andre_db_user:your_actual_password@cluster0.4n3jsrs.mongodb.net/?appName=Cluster0"
